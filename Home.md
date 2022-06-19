@@ -4,11 +4,11 @@ Welcome to the assessment_three_sdv503_2022-NewFacesV2 wiki!
 
 SDV503 Assessment 3 required me to create a C# program that can take 2 inputs that are numbers, and then select a math operator to perform a function with the two numbers.
 
-Variables### 
+##Variables 
 
 The program will require only 2 variables,  num1,  and num2. These values will have to be set to 0 at the start of the program.
 
-Operators### 
+##Operators
 
 The assessment required me to perform 6 math operators, those operator are as followed;
 
@@ -19,13 +19,13 @@ Division /
 Remainder %
 To the power ^
 
-Input### 
+##Input
 
 The application will need to take input from the user for the numbers entered and also for the operator.
 
 This will require the use of Convert.ToDouble(Console.Readline()) to take input for the numbers. It will only accept numbers including decimals.
 
-Performing operators### 
+##Performing operators
 
 The application will need to give the user a list of options, with a single letter representing the operator, a (addition) s (subtraction) m (multiplication) d (division) r (remainder) p (power).
 
